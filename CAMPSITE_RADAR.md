@@ -1,5 +1,5 @@
 # 🏕️ Campsite Radar: Live Issue & Bug Crawler
-**Last Automated Crawl**: `2026-11-29 21:01 UTC`
+**Last Automated Crawl**: `2026-12-01 03:21 UTC`
 
 > *"Leave the campsite cleaner than you found it. Here are the freshest upstream issues ready for intellectual bread."*
 
@@ -8,10 +8,10 @@
 ### 🏕️ freeCodeCamp ([`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp))
 _Global developer reciprocity & curriculum tasks (open to all, no permission needed)_
 
+* [**#71820: Logical AND lecture: the 'hello' example says both operands are true, but 'hello' is not true**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71820) (2026-11-29) `help wanted` `scope: curriculum`
 * [**#71585: Bug: Settings sagas silently drop errors on failure**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71585) (2026-11-04) `help wanted` `platform: learn`
 * [**#71399: Table on certification page doesn't look good.**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71399) (2026-10-27) `help wanted`
-* [**#68228: add Number.isInteger to module review**](https://github.com/freeCodeCamp/freeCodeCamp/issues/68228) (2026-06-25) `help wanted` `scope: curriculum`
-* [**#65887: Improve solution download format to ZIP project structure**](https://github.com/freeCodeCamp/freeCodeCamp/issues/65887) (2026-02-14) `help wanted` `platform: learn`
+* [**#70497: fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz**](https://github.com/freeCodeCamp/freeCodeCamp/issues/70497) (2026-09-29) `help wanted` `scope: a11y` `platform: learn`
 
 ### 🌤️ NOAA weather.gov 2.0 ([`weather-gov/weather.gov`](https://github.com/weather-gov/weather.gov))
 _Federal atmospheric telemetry & USWDS web modernization_
