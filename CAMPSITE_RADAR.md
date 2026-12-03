@@ -1,5 +1,5 @@
 # 🏕️ Campsite Radar: Live Issue & Bug Crawler
-**Last Automated Crawl**: `2026-12-02 11:26 UTC`
+**Last Automated Crawl**: `2026-12-03 15:23 UTC`
 
 > *"Leave the campsite cleaner than you found it. Here are the freshest upstream issues ready for intellectual bread."*
 
@@ -8,10 +8,10 @@
 ### 🏕️ freeCodeCamp ([`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp))
 _Global developer reciprocity & curriculum tasks (open to all, no permission needed)_
 
+* [**#71856: Make colspan visible in the Book Catalog Table footer**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71856) (2026-12-02) `help wanted` `scope: curriculum` `rwd v9 cert`
+* [**#71783: Count missing rooms consistently in Build a Campus Directory Normalizer**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71783) (2026-11-25) `help wanted` `scope: curriculum` `js v9 cert`
 * [**#71585: Bug: Settings sagas silently drop errors on failure**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71585) (2026-11-04) `help wanted` `platform: learn`
-* [**#71494: Digital Pet Game lab: PetMood enum and Record tests reject valid TypeScript**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71494) (2026-10-31) `help wanted` `scope: curriculum` `frontend libraries v9 cert`
 * [**#71399: Table on certification page doesn't look good.**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71399) (2026-10-27) `help wanted`
-* [**#70497: fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz**](https://github.com/freeCodeCamp/freeCodeCamp/issues/70497) (2026-09-29) `help wanted` `scope: a11y` `platform: learn`
 
 ### 🌤️ NOAA weather.gov 2.0 ([`weather-gov/weather.gov`](https://github.com/weather-gov/weather.gov))
 _Federal atmospheric telemetry & USWDS web modernization_
