@@ -1,5 +1,5 @@
 # 🏕️ Campsite Radar: Live Issue & Bug Crawler
-**Last Automated Crawl**: `2026-12-08 02:41 UTC`
+**Last Automated Crawl**: `2026-12-08 23:50 UTC`
 
 > *"Leave the campsite cleaner than you found it. Here are the freshest upstream issues ready for intellectual bread."*
 
@@ -8,10 +8,10 @@
 ### 🏕️ freeCodeCamp ([`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp))
 _Global developer reciprocity & curriculum tasks (open to all, no permission needed)_
 
+* [**#71918: Debugging a Registration Form Step 1 rejects a semicolonless final declaration**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71918) (2026-12-08) `help wanted` `scope: curriculum` `js v9 cert`
+* [**#71819: Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71819) (2026-11-29) `help wanted` `scope: a11y` `platform: learn`
 * [**#71585: Bug: Settings sagas silently drop errors on failure**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71585) (2026-11-04) `help wanted` `platform: learn`
-* [**#71399: Table on certification page doesn't look good.**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71399) (2026-10-27) `help wanted`
-* [**#70497: fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz**](https://github.com/freeCodeCamp/freeCodeCamp/issues/70497) (2026-09-29) `help wanted` `scope: a11y` `platform: learn`
-* [**#70200: "Build a Bookmark Manager App" Example Project Not Working: `iframe` `sandbox` Missing `allow-same-origin` Flag**](https://github.com/freeCodeCamp/freeCodeCamp/issues/70200) (2026-09-19) `help wanted` `scope: curriculum` `js v9 cert`
+* [**#71470: Don't show C# exam results on cert page**](https://github.com/freeCodeCamp/freeCodeCamp/issues/71470) (2026-10-30) `help wanted`
 
 ### 🌤️ NOAA weather.gov 2.0 ([`weather-gov/weather.gov`](https://github.com/weather-gov/weather.gov))
 _Federal atmospheric telemetry & USWDS web modernization_
